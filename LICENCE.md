@@ -1,0 +1,1 @@
+This code is licensed under the CC0 1.0 Universal Deed.  For details, see https://creativecommons.org/publicdomain/zero/1.0/.

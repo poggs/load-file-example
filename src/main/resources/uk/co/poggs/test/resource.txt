@@ -1,0 +1,1 @@
+This is resources/uk/co/poggs/test/resource.txt
